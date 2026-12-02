@@ -62,7 +62,7 @@ Ongoing help fits when the work is steady and repeats: duplicates keep coming ba
 
 This is where Alfie sits. Alfie is a RevOps service for growing SaaS companies that run on HubSpot: hands-on RevOps help plus automation that does the repetitive HubSpot upkeep, like merging duplicates, fixing required fields and routing new contacts and companies, by rules you set and with your admin in control of what changes.
 
-The difference is the starting point. Alfie starts from written rules you approve, checks your records against them, asks the right person in Slack when a rule says so, and keeps a record of every change. You keep the rules document whether or not you keep using Alfie.
+The difference is the starting point. Alfie starts from written rules you approve, checks your records against them, asks the right person in Slack when a rule says so, and keeps {% include post-link.html slug="revops-glossary" text="a record of every change" %}. You keep the rules document whether or not you keep using Alfie.
 
 ## How do an agency, a freelance admin and ongoing help compare?
 

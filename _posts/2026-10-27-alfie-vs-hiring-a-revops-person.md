@@ -52,7 +52,7 @@ In practice, these are the jobs it takes on:
 
 - **Merges duplicates.** Alfie finds {% include post-link.html slug="merge-duplicate-companies-hubspot" text="duplicate contacts and companies" %} by your matching rules, like the two Acme Incs, and drafts each merge with the surviving values chosen by rule.
 - **Fills and fixes required fields.** It catches deals that reach a stage without what your team agreed, like a close date at Proposal, and sends each owner a Slack digest of what's missing.
-- **Routes new contacts and companies.** Alfie routes new contacts and companies to the right owner by account, territory or segment, and round robin, with your admin approving.
+- **Routes new contacts and companies.** Alfie routes new contacts and companies to the right owner by account, territory or segment, and {% include post-link.html slug="revops-glossary" text="round robin" %}, with your admin approving.
 - **Moves a leaver's accounts.** When a rep leaves, Alfie proposes who takes over each account, and nothing moves until your admin approves.
 - **Tidies properties.** It standardizes emails, phone numbers, websites, countries and states, and clears placeholder values like 'test' or 'n/a'.
 - **Links parents and subsidiaries.** AI suggests which companies belong together, like Acme EU under Acme, from the fields already in HubSpot, and you confirm before anything is linked.

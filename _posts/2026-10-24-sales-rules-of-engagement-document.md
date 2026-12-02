@@ -53,7 +53,7 @@ Five sections cover most growing SaaS teams. Keep each rule to a sentence or two
 
 Who owns what, and how it's decided.
 
-- How accounts are assigned: by territory, segment, company size, or round robin
+- How accounts are assigned: by {% include post-link.html slug="revops-glossary" text="territory" %}, segment, company size, or round robin
 - Whether there's a limit on how many named accounts one rep can hold
 - What happens when a rep leaves or changes role
 - How long an account stays with a rep without activity before it goes back to the pool

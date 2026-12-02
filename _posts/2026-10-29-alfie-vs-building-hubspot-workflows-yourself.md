@@ -57,7 +57,7 @@ Here's how that works:
 
 1. **It starts from written rules.** You start on standard rules for the basics, adjusted to your team. Alfie keeps them and gives you a written copy, as Markdown or PDF, to keep wherever you like. To change a rule, you tell us, and we update it and send you the new version.
 2. **It does the jobs.** Alfie finds {% include post-link.html slug="merge-duplicate-companies-hubspot" text="duplicate contacts and companies" %} and drafts each merge with the surviving values chosen by rule. It sends each owner a Slack digest of the deals missing what your team agreed, and tidies emails, phone numbers, websites and countries. It routes new contacts and companies to the right owner by account, territory or segment, and round robin, with your admin approving.
-3. **It checks its own work.** After each write, Alfie is designed to read the record back from HubSpot and count nothing as done until it matches. You can see and export a record of each change Alfie makes.
+3. **It checks its own work.** After each write, Alfie is designed to read the record back from HubSpot and count nothing as done until it matches. You can see and export {% include post-link.html slug="revops-glossary" text="a record of each change" %} Alfie makes.
 
 Deals that reach a stage without the details your team agreed are flagged, not blocked.
 
