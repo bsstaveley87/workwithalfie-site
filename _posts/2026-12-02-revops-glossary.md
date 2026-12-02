@@ -6,8 +6,8 @@ description: "A RevOps glossary for small SaaS teams: plain definitions of rules
 slug: revops-glossary
 primary_keyword: "RevOps glossary"
 secondary_keywords: ["RevOps terms", "change record", "read-back verification", "least-privilege access"]
-date: 2026-10-24 # draft date; set to the real publish date when it goes live
-last_modified_at: 2026-10-24
+date: 2026-12-02
+last_modified_at: 2026-12-02
 category: rules-process
 tags: [glossary, revops]
 author: "The Alfie team"
@@ -26,10 +26,6 @@ faq:
     a: "In approval-first mode, Alfie proposes fixes and every write waits for a person to approve it. With a signed-off rule, that single rule runs on its own after your admin signs off that version of the rule. Merges always need a fresh admin approval."
 related_pages: [/features, /how-it-works, /security, /forecastai, /enrichai]
 related_posts: [/blog/sales-rules-of-engagement-document/, /blog/who-should-approve-crm-changes/, /blog/should-ai-be-allowed-to-change-your-crm/]
-# PREVIEW ONLY. Not for launch: remove before merging unless Ben approves it.
-preview_only: true
-noindex: true
-sitemap: false
 permalink: /blog/revops-glossary/
 ---
 
