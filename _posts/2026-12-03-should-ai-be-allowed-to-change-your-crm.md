@@ -6,8 +6,8 @@ description: "Should AI be allowed to change your CRM? Yes, within limits: AI pr
 slug: should-ai-be-allowed-to-change-your-crm
 primary_keyword: "should AI be allowed to change your CRM"
 secondary_keywords: ["AI changing CRM data", "CRM changes that need a person", "roll out AI in your CRM"]
-date: 2026-10-24 # draft date; set to the real publish date when it goes live
-last_modified_at: 2026-10-24
+date: 2026-12-03
+last_modified_at: 2026-12-03
 category: rules-process
 tags: [ai, approvals, crm-governance]
 author: "The Alfie team"
@@ -27,10 +27,6 @@ faq:
     a: "No. Send the model only the fields a task needs, on terms where it isn't used to train models, and agree how long any AI-processed data is kept."
 related_pages: [/security, /how-it-works, /features]
 related_posts: [/blog/who-should-approve-crm-changes/, /blog/merge-duplicate-companies-hubspot/, /blog/revops-glossary/]
-# PREVIEW ONLY. Not for launch: remove before merging unless Ben approves it.
-preview_only: true
-noindex: true
-sitemap: false
 permalink: /blog/should-ai-be-allowed-to-change-your-crm/
 ---
 
