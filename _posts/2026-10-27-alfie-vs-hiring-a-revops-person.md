@@ -55,7 +55,7 @@ In practice, these are the jobs it takes on:
 - **Routes new contacts and companies.** Alfie routes new contacts and companies to the right owner by account, territory or segment, and {% include post-link.html slug="revops-glossary" text="round robin" %}, with your admin approving.
 - **Moves a leaver's accounts.** When a rep leaves, Alfie proposes who takes over each account, and nothing moves until your admin approves.
 - **Tidies properties.** It standardizes emails, phone numbers, websites, countries and states, and clears placeholder values like 'test' or 'n/a'.
-- **Links parents and subsidiaries.** AI suggests which companies belong together, like Acme EU under Acme, from the fields already in HubSpot, and you confirm before anything is linked.
+- **Links parents and subsidiaries.** {% include post-link.html slug="should-ai-be-allowed-to-change-your-crm" text="AI suggests" %} which companies belong together, like Acme EU under Acme, from the fields already in HubSpot, and you confirm before anything is linked.
 - **Takes record updates from Slack.** Your team asks for a change, one record or a pasted list, and Alfie makes it once it passes your rules.
 
 Example: Priya, a rep, leaves on a Friday with 300 accounts still in her name. By Monday, Alfie has proposed an owner for each one, and Sam, your admin, clears the list from one Slack message instead of an afternoon in HubSpot views.

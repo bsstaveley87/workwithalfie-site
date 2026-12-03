@@ -64,20 +64,20 @@ Any change that's hard to undo, or that moves someone's book of business, should
 
 That usually means:
 
-- **Merging records.** One record's values win, and history is combined.
+- **Merging records.** {% include post-link.html slug="merge-duplicate-companies-hubspot" text="One record's values win" %}, and history is combined.
 - **Moving a departing rep's records** to someone else.
 - **Reassigning a customer account** to a different rep.
 - **Changing the rules themselves.**
 
-Some things are better flagged than changed. A deal at Proposal with no close date is a question for its owner, not a reason to stop the deal moving. Flag it and let the person fix it.
+Some things are better flagged than changed. {% include post-link.html slug="hubspot-required-fields-by-deal-stage" text="A deal at Proposal with no close date" %} is a question for its owner, not a reason to stop the deal moving. Flag it and let the person fix it.
 
 For a fuller view of who should say yes to what, see {% include post-link.html url="/blog/who-should-approve-crm-changes/" text="who should approve CRM changes" %}.
 
 ## What should you check before AI touches your CRM?
 
-Run through this checklist before you let any AI tool write to your CRM, whether it's built in, bought or home-grown:
+Run through this checklist before you let any AI tool write to your CRM, whether it's built in, bought or {% include post-link.html slug="alfie-vs-building-hubspot-workflows-yourself" text="home-grown" %}:
 
-1. **Are the rules written down?** If the AI is guessing your rules, it will guess differently from your team.
+1. **Are the {% include post-link.html slug="sales-rules-of-engagement-document" text="rules written down" %}?** If the AI is guessing your rules, it will guess differently from your team.
 2. **Does it ask only for the permissions it needs?** Access should grow when a new task needs it, with your admin's approval.
 3. **Does it send only the fields a task needs to the model?** And is that data kept out of model training?
 4. **Do fixed checks decide what's allowed?** The AI can propose. Written rules, not the model, should say yes or no.
