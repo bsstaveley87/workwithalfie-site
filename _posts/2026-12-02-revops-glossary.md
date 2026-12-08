@@ -78,7 +78,7 @@ A snapshot of where your data stands against your rules before anything is fixed
 A record or request that a rule doesn't allow as it stands, and which needs a person to decide.
 
 **CRM governance.**
-The agreed rules for who can change what in the CRM, and how those changes are checked and recorded.
+The agreed rules for {% include post-link.html slug="who-should-approve-crm-changes" text="who can change what in the CRM" %}, and how those changes are checked and recorded.
 
 ## Ownership and routing
 

@@ -30,7 +30,7 @@ related_posts: [/blog/should-ai-be-allowed-to-change-your-crm/, /blog/sales-rule
 permalink: /blog/who-should-approve-crm-changes/
 ---
 
-Duplicates get merged, missing fields get fixed and new contacts get routed to the right rep. That's the CRM work a growing team needs done every week. CRM governance decides who should approve each of those changes, and most teams never decide it. Approval happens by habit: whoever notices, whoever's online. That works until two people make opposite calls on the same account.
+Duplicates get merged, {% include post-link.html slug="hubspot-required-fields-by-deal-stage" text="missing fields get fixed" %} and new contacts get routed to the right rep. That's the CRM work a growing team needs done every week. CRM governance decides who should approve each of those changes, and most teams never decide it. Approval happens by habit: whoever notices, whoever's online. That works until two people make opposite calls on the same account.
 
 ## Why does CRM governance matter?
 
