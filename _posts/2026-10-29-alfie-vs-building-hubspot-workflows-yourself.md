@@ -95,7 +95,7 @@ Alfie tends to fit when:
 - **The upkeep keeps landing on one person.** The founder, or whoever inherited HubSpot, is still merging records and chasing close dates after hours.
 - **The rules live in someone's head.** Nobody can say which workflow enforces which rule, or why.
 - **The person who built the workflows has moved on.** Or HubSpot sits with a founder who doesn't have time to maintain them.
-- **Some changes need a person first.** Merges and moving a leaver's accounts shouldn't happen silently.
+- **Some changes need a person first.** Merges and moving a leaver's accounts {% include post-link.html slug="who-should-approve-crm-changes" text="shouldn't happen silently" %}.
 - **You want a record you can hand to someone.** A written {% include post-link.html slug="sales-rules-of-engagement-document" text="rules document" %} and a record of each change make the setup easier to explain, audit and hand over.
 
 ## Do you have to choose?
