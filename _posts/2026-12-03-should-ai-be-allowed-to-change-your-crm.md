@@ -7,7 +7,7 @@ slug: should-ai-be-allowed-to-change-your-crm
 primary_keyword: "should AI be allowed to change your CRM"
 secondary_keywords: ["AI changing CRM data", "CRM changes that need a person", "roll out AI in your CRM"]
 date: 2026-12-03
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-08
 category: rules-process
 tags: [ai, approvals, crm-governance]
 author: "The Alfie team"
@@ -96,7 +96,7 @@ A sensible order:
 
 - **Read-only first.** The tool reads your data, runs your rules in the background and shows you where you stand. Nothing changes.
 - **Then proposals, each approved.** Every change waits for a person.
-- **Then rules you trust run on their own.** Once your admin is happy with a specific rule, they sign it off. Hard-to-undo changes, like merges, still wait for approval.
+- **Then rules you trust run on their own.** Once your admin is happy with a specific rule, they sign it off. Hard-to-undo changes, like merges and moving a leaver's records, still wait for approval.
 
 If a rule changes, its sign-off should be given again.
 
