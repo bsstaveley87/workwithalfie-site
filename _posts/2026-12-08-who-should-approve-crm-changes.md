@@ -1,21 +1,21 @@
 ---
 layout: post
-title: "Who should approve CRM changes, and when?"
-meta_title: "Who should approve CRM changes, and when? · Alfie"
-description: "Who should approve CRM changes? The person who owns the rule. Who approves merges, ownership moves and data fixes, and when approval can stop."
+title: "CRM governance: who should approve CRM changes, and when?"
+meta_title: "CRM governance: who should approve CRM changes? · Alfie"
+description: "CRM governance in plain words: who should approve merges, ownership moves and data fixes, and when a routine fix can run without asking."
 slug: who-should-approve-crm-changes
-primary_keyword: "who should approve CRM changes"
-secondary_keywords: ["CRM change approval process", "approve CRM changes", "CRM change record"]
-date: 2026-10-24 # draft date; set to the real publish date when it goes live
-last_modified_at: 2026-10-24
+primary_keyword: "crm governance"
+secondary_keywords: ["who should approve CRM changes", "CRM change approval process", "approve CRM changes", "CRM change record"]
+date: 2026-12-08
+last_modified_at: 2026-12-08
 category: rules-process
 tags: [approvals, crm-governance]
 author: "The Alfie team"
-og_title: "Who should approve CRM changes, and when?"
-og_description: "Who should approve CRM changes? The person who owns the rule. Who approves merges, ownership moves and data fixes, and when approval can stop."
+og_title: "CRM governance: who should approve CRM changes, and when?"
+og_description: "CRM governance in plain words: who should approve merges, ownership moves and data fixes, and when a routine fix can run without asking."
 og_image: /assets/og/blog.png
-og_image_alt: "Alfie blog: Who should approve CRM changes, and when?"
-summary: "CRM changes should be approved by the person who owns the rule they touch: usually your CRM admin for merges and data rules, and the sales lead for moving accounts between reps. Deals missing details are flagged to their owner, not changed. Routine fixes can skip approval once your admin signs off that rule. Merges always need approval."
+og_image_alt: "Alfie blog: CRM governance: who should approve CRM changes, and when?"
+summary: "CRM changes should be approved by the person who owns the rule they touch: usually your CRM admin for merges and data rules, and the sales lead for moving accounts between reps. Deals missing details are flagged to their owner, not changed. Routine fixes can skip approval once your admin signs off that rule. Merges and moving a departing rep's records always need approval."
 faq:
   - q: "Who should approve changes in a CRM?"
     a: "The person who owns the rule the change touches. On a small team that's usually the CRM admin for merges and data rules, and the sales lead for moving accounts between reps. Write the names down next to the rules."
@@ -27,18 +27,14 @@ faq:
     a: "The request, the proposed change, the rule and rule version that checked it, who approved it, the values before and after, and confirmation that the change landed."
 related_pages: [/how-it-works, /security, /features]
 related_posts: [/blog/should-ai-be-allowed-to-change-your-crm/, /blog/sales-rules-of-engagement-document/, /blog/merge-duplicate-companies-hubspot/]
-# PREVIEW ONLY. Not for launch: remove before merging unless Ben approves it.
-preview_only: true
-noindex: true
-sitemap: false
 permalink: /blog/who-should-approve-crm-changes/
 ---
 
-Most growing teams never decide who should approve CRM changes. Approval happens by habit: whoever notices, whoever's online. That works until two people make opposite calls on the same account.
+Duplicates get merged, missing fields get fixed and new contacts get routed to the right rep. That's the CRM work a growing team needs done every week. CRM governance decides who should approve each of those changes, and most teams never decide it. Approval happens by habit: whoever notices, whoever's online. That works until two people make opposite calls on the same account.
 
-## Why does a CRM change approval process matter?
+## Why does CRM governance matter?
 
-It stops hard-to-undo changes from happening quietly. A CRM change approval process is a short written rule set: which changes need a person to say yes, which person, and how that yes is recorded.
+It stops hard-to-undo changes from happening quietly. CRM governance starts with a CRM change approval process, a short written rule set: which changes need a person to say yes, which person, and how that yes is recorded.
 
 Without one, three things tend to happen. Changes stall because nobody's sure they're allowed to decide. Or they happen without the right person knowing, and a rep finds a customer moved off their book. Or the same question gets a different answer each week, and the rules drift.
 
@@ -51,17 +47,17 @@ Match each kind of change to the person who owns the rule behind it. A starting 
 | Change | Who approves | Can it run without asking later? |
 |---|---|---|
 | Standardizing a format, such as country or phone | CRM admin signs off the rule once | Yes, once the rule is signed off |
-| Filling a missing field from a trusted source | CRM admin signs off the rule once | Yes, once the rule is signed off |
+| Clearing placeholder values, such as "test" or "n/a" | CRM admin signs off the rule once | Yes, once the rule is signed off |
 | Deal missing agreed details at a stage | Nobody: flag it to the deal owner | It's a flag, not a change |
 | Merging duplicate records | CRM admin | No. Every merge is approved |
 | Moving a departing rep's records | CRM admin | No. Always approved |
-| Moving an account to a different rep | Sales lead | Only within rules the sales lead has signed off |
+| Moving an account to a different rep | Sales lead | No. Ownership changes are proposed; a named person approves each one |
 | Linking a parent and subsidiary company | CRM admin or account owner | No. AI can suggest the link, but nothing changes until a person approves it |
 | Changing a rule itself | The rule's owner, often the founder or head of sales | No |
 
 Two patterns sit behind the table. Changes that are hard to undo, or that move someone's book of business, always get a person. Changes that only tidy data can earn their way to running on their own.
 
-## Who should the approvers be on a small team?
+## CRM governance on a small team: who are the approvers?
 
 Usually two or three people, not a committee. A founder or head of sales owns the rules. A CRM admin, often a sales or ops lead doing it on the side, approves data changes. The sales lead approves ownership moves.
 
@@ -108,9 +104,10 @@ Alfie is a RevOps service for growing SaaS companies that run on HubSpot: hands-
 Your rules say which changes need a person, and which person. Alfie is designed so that:
 
 - Alfie asks in Slack and waits. Slack is required, and there are no email approvals.
-- In the first week Alfie only reads HubSpot. Then every change waits for approval. A rule runs on its own only after your admin signs it off, and that sign-off is recorded against that version of the rule.
+- In the first week Alfie only reads HubSpot: it shows what it would fix and changes nothing. Approvals start in week two, and every change waits for a yes. A rule runs on its own only after your admin signs it off, and that sign-off is recorded against that version of the rule.
 - Merges and moving a leaver's records always need your admin's approval.
-- Deals missing agreed details are flagged, not blocked.
+- New owners are proposed; they are never assigned without an OK.
+- Deals missing agreed details are flagged to their owner in a Slack digest, not blocked or filled in automatically.
 - It keeps a record of every change it makes that can't be edited after the fact, which you can see and export.
 
 AI can propose a change, such as a parent and subsidiary company link, but your rules decide whether it's allowed, and nothing changes in HubSpot until it's approved. More on where AI fits in {% include post-link.html url="/blog/should-ai-be-allowed-to-change-your-crm/" text="should AI be allowed to change your CRM?" %}. See [how a change goes from request to verified](/how-it-works/), [how Alfie handles access and data](/security/) and [what it does](/features/).

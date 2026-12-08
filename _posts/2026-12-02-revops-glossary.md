@@ -7,7 +7,7 @@ slug: revops-glossary
 primary_keyword: "RevOps glossary"
 secondary_keywords: ["RevOps terms", "change record", "read-back verification", "least-privilege access"]
 date: 2026-12-02
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-08
 category: rules-process
 tags: [glossary, revops]
 author: "The Alfie team"
@@ -23,7 +23,7 @@ faq:
   - q: "What is the difference between weighted pipeline and a forecast?"
     a: "Weighted pipeline multiplies each open deal's amount by its stage probability. A forecast is a judgment of what will actually close in a period, which may use weighted pipeline as one input."
   - q: "What does approval-first vs a signed-off rule mean at Alfie?"
-    a: "In approval-first mode, Alfie proposes fixes and every write waits for a person to approve it. With a signed-off rule, that single rule runs on its own after your admin signs off that version of the rule. Merges always need a fresh admin approval."
+    a: "In approval-first mode, Alfie proposes fixes and every write waits for a person to approve it. With a signed-off rule, that single rule runs on its own after your admin signs off that version of the rule. Merges and moving a departing rep's records always need a fresh admin approval."
 related_pages: [/features, /how-it-works, /security, /forecastai, /enrichai]
 related_posts: [/blog/sales-rules-of-engagement-document/, /blog/who-should-approve-crm-changes/, /blog/should-ai-be-allowed-to-change-your-crm/]
 permalink: /blog/revops-glossary/
@@ -59,13 +59,13 @@ A recorded decision by your HubSpot admin that a rule can run without asking eac
 The mode where Alfie proposes each fix and every write waits for a person to approve it in Slack; every team starts here, after a first read-only week.
 
 **Signed-off rule (at Alfie).**
-A single rule that runs on its own, only after your admin has signed off that version of the rule; merges never run this way and always need a fresh admin approval.
+A single rule that runs on its own, only after your admin has signed off that version of the rule; merges and moving a departing rep's records never run this way and always need a fresh admin approval.
 
 At Alfie the rollout runs in this order:
 
 1. **Read-only week:** Alfie reads and reports, and changes nothing.
 2. **Every change approved:** Alfie proposes fixes, and each one waits for a person to approve it in Slack.
-3. **Signed-off rules run on their own:** only rules your admin has signed off run without asking. Merges always wait for your admin.
+3. **Signed-off rules run on their own:** only rules your admin has signed off run without asking. Merges and moving a departing rep's records always wait for your admin.
 
 **Read-only week.**
 A first period where a tool can read your CRM but not change it.
@@ -183,5 +183,5 @@ A rep's or manager's call on a deal, such as commit or best case, used to build 
 A deal whose expected close date has moved into a later period.
 *At Alfie:* [ForecastAI](/forecastai/) is an optional add-on: a weekly leadership forecast built from the activity logged in HubSpot, read-only, never shown to reps. Each digest shows its view next to what reps entered and HubSpot's weighted pipeline, plus deals that slipped or moved forward.
 
-**Insufficient evidence.**
-*At Alfie:* what ForecastAI says about a deal that has too little logged activity to forecast, rather than guess.
+**Low coverage.**
+*At Alfie:* what [ForecastAI](/forecastai/) calls a deal that has too little recent activity to forecast. Those deals are listed separately as low coverage, rather than guessed.
