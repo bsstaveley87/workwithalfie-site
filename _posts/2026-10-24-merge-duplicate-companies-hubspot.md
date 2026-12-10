@@ -90,7 +90,7 @@ That's how Alfie handles it. Duplicates are found by rule and merged once your a
 
 Fix the sources you found in the first step.
 
-- **Imports:** match on domain before importing, and include the domain column.
+- **Imports:** {% include post-link.html slug="import-contacts-hubspot-without-duplicates" text="match on domain before importing" %}, and include the domain column.
 - **Integrations:** check whether each one creates companies, and on what basis.
 - **People:** make "search first" part of the rules, and keep naming consistent.
 - **A regular check:** a weekly list of new companies that share a domain with an existing one. When it's empty for a month, move it to monthly.

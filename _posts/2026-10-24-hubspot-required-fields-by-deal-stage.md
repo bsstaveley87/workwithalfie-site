@@ -74,7 +74,7 @@ Menus and options change, and some features depend on your HubSpot subscription,
 
 The prompt appears when a person moves a deal in HubSpot. Deals can also change stage in other ways, and you should check how each one behaves in your portal:
 
-- **Imports** that create or update deals in bulk
+- **{% include post-link.html slug="import-contacts-hubspot-without-duplicates" text="Imports" %}** that create or update deals in bulk
 - **Integrations** that update deal stages from other tools
 - **Automations** that move deals when something else happens
 - **Deals that were already past the stage** before you added the rule
