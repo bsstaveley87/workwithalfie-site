@@ -36,7 +36,7 @@ related_posts: [/blog/merge-duplicate-companies-hubspot/, /blog/hubspot-required
 An import creates a duplicate when HubSpot can't tell that a row is a record it already has. That happens in a few common ways:
 
 - **No unique identifier.** The file has names and companies but no email, domain or Record ID column, so every row looks new.
-- **A different identifier.** The contact is already in HubSpot under a work email, and the file has their personal one.
+- **A different identifier.** The contact is already in HubSpot under {% include post-link.html slug="merge-duplicate-contacts-hubspot" text="a work email, and the file has their personal one" %}.
 - **Companies matched by name.** "Acme", "Acme Inc." and "ACME Corp" are three different names, so a name-only file can make three companies.
 - **The same file imported twice,** or two people importing overlapping event lists in the same week.
 

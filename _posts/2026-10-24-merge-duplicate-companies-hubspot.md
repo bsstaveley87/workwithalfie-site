@@ -44,7 +44,7 @@ HubSpot can associate contacts with companies by email domain, which helps. But 
 
 ## Why does it matter?
 
-Duplicates split the history of one customer across two records. Two reps can both believe they own the account. Activity, deals and contacts end up attached to different versions, so reports undercount, and nobody sees the full picture before a call.
+Duplicates split the history of one customer across two records. Two reps can both believe they own the account. Activity, deals and {% include post-link.html slug="merge-duplicate-contacts-hubspot" text="contacts" %} end up attached to different versions, so reports undercount, and nobody sees the full picture before a call.
 
 ## What counts as a duplicate?
 
