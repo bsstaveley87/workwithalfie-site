@@ -111,7 +111,7 @@ The properties a deal must have before it counts as being in a given pipeline st
 *At Alfie:* deals that reach a stage without the details your team agreed are flagged, not blocked.
 
 **Duplicate record.**
-Two or more CRM records that describe the same real-world company, contact or deal.
+Two or more CRM records that describe the same real-world company, {% include post-link.html slug="merge-duplicate-contacts-hubspot" text="contact" %} or deal.
 *At Alfie:* duplicates are found by rule, such as a shared domain, not by guesswork.
 
 **Merge.**
