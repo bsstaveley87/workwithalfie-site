@@ -102,7 +102,7 @@ The rules that decide who gets a new lead or contact, and how fast.
 The person a record goes to when no routing rule matches it.
 
 **Reassignment.**
-Moving a record from one owner to another, for example when a rep leaves or a territory changes.
+Moving a record from one owner to another, for example {% include post-link.html slug="reassign-departing-rep-records-hubspot" text="when a rep leaves" %} or a territory changes.
 
 ## Clean data
 

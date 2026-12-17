@@ -50,7 +50,7 @@ Match each kind of change to the person who owns the rule behind it. A starting 
 | Clearing placeholder values, such as "test" or "n/a" | CRM admin signs off the rule once | Yes, once the rule is signed off |
 | Deal missing agreed details at a stage | Nobody: flag it to the deal owner | It's a flag, not a change |
 | Merging duplicate records | CRM admin | No. Every merge is approved |
-| Moving a departing rep's records | CRM admin | No. Always approved |
+| {% include post-link.html slug="reassign-departing-rep-records-hubspot" text="Moving a departing rep's records" %} | CRM admin | No. Always approved |
 | Moving an account to a different rep | Sales lead | No. Ownership changes are proposed; a named person approves each one |
 | Linking a parent and subsidiary company | CRM admin or account owner | No. AI can suggest the link, but nothing changes until a person approves it |
 | Changing a rule itself | The rule's owner, often the founder or head of sales | No |
