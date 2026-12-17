@@ -38,7 +38,7 @@ At a growing SaaS company, a first RevOps hire usually covers three kinds of wor
 
 - **Strategy.** Pipeline definitions, forecasting process, territory design, comp plan mechanics, and the reporting the leadership team runs the business on.
 - **Systems.** The CRM and everything connected to it: marketing tools, billing, product data, support. They decide how data moves between them.
-- **Upkeep.** Merging the two "Acme Inc" records, chasing the deal at Proposal with no close date, moving a leaver's accounts to new owners, and the steady stream of "can you fix this record" requests.
+- **Upkeep.** Merging the two "Acme Inc" records, chasing the deal at Proposal with no close date, {% include post-link.html slug="reassign-departing-rep-records-hubspot" text="moving a leaver's accounts to new owners" %}, and the steady stream of "can you fix this record" requests.
 
 The first two need judgment, context and time in meetings. The third never stops coming, and it usually lands on a founder or a sales lead who never asked for it.
 

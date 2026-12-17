@@ -65,7 +65,7 @@ Any change that's hard to undo, or that moves someone's book of business, should
 That usually means:
 
 - **Merging records.** {% include post-link.html slug="merge-duplicate-companies-hubspot" text="One record's values win" %}, and history is combined.
-- **Moving a departing rep's records** to someone else.
+- **{% include post-link.html slug="reassign-departing-rep-records-hubspot" text="Moving a departing rep's records" %}** to someone else.
 - **Reassigning a customer account** to a different rep.
 - **Changing the rules themselves.**
 
