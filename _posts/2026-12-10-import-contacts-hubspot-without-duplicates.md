@@ -83,7 +83,7 @@ Contacts usually match cleanly on email. Companies are where duplicates slip thr
 After the import, list the new companies it created and compare them against companies you already had:
 
 - **Same domain as an existing company:** almost always a duplicate. Merge it, following your rules for which values win.
-- **Same name, different domain:** often a subsidiary or regional office. Link it to the parent company instead of merging.
+- **Same name, different domain:** often a subsidiary or regional office. {% include post-link.html slug="hubspot-parent-child-companies" text="Link it to the parent company" %} instead of merging.
 - **No domain at all:** find the domain before anyone starts working the account.
 
 For the merge itself, see {% include post-link.html slug="merge-duplicate-companies-hubspot" text="how to merge duplicate companies in HubSpot without losing data" %}.

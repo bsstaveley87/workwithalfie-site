@@ -53,7 +53,7 @@ Write this down before you open a pair. A sensible order (Example; adjust to you
 4. **Same name, different company, different phone.** Leave them. A shared name is not a duplicate.
 5. **No email on one record,** but the name, phone, and company match. Review, then merge if it is the same person.
 
-Don't merge on a typo until a person has looked at both records. Company duplicates are a separate decision: the same domain is usually one company, and a subsidiary should be linked, not merged. See {% include post-link.html slug="merge-duplicate-companies-hubspot" text="how to merge duplicate companies in HubSpot without losing data" %}.
+Don't merge on a typo until a person has looked at both records. Company duplicates are a separate decision: the same domain is usually one company, and {% include post-link.html slug="hubspot-parent-child-companies" text="a subsidiary should be linked" %}, not merged. See {% include post-link.html slug="merge-duplicate-companies-hubspot" text="how to merge duplicate companies in HubSpot without losing data" %}.
 
 ## Which values should win
 

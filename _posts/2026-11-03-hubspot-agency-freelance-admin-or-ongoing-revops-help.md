@@ -69,7 +69,7 @@ The difference is the starting point. Alfie starts from written rules you approv
 | | HubSpot agency | Freelance admin | Ongoing RevOps help (Alfie) |
 |---|---|---|---|
 | Shape of the work | Defined projects | Flexible hours on a task list | A standing process on written rules |
-| Best for | Setups, rebuilds, migrations, multi-skill builds | Varied hands-on tasks, modest volume | Steady upkeep: clean records, parent and child companies, record updates |
+| Best for | Setups, rebuilds, migrations, multi-skill builds | Varied hands-on tasks, modest volume | Steady upkeep: clean records, {% include post-link.html slug="hubspot-parent-child-companies" text="parent and child companies" %}, record updates |
 | Who decides | The scope you agree | You and the admin, case by case | Your approved rules; a person approves where they say so |
 | Rules written down | Depends on the engagement | Depends on the person | Always: Alfie keeps your approved rules and gives you a written copy |
 | Record of changes | Depends on the engagement | Depends on the person | Designed to keep a record of every change Alfie makes, which you can export |

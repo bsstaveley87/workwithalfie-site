@@ -40,7 +40,7 @@ Where it tends to help:
 
 - **Reading requests.** "Move Acme to Sarah" or a pasted list of 30 accounts becomes a set of proposed changes.
 - **Spotting likely duplicates,** including ones with different names or domains.
-- **Suggesting company structure,** such as which records are subsidiaries of a parent company.
+- **Suggesting company structure,** such as which records are {% include post-link.html slug="hubspot-parent-child-companies" text="subsidiaries of a parent company" %}.
 - **Explaining a proposal in plain words,** so the approver knows what they're saying yes to.
 
 What AI shouldn't do is decide your rules. Who owns an account, what a deal needs at each stage, and when two records are the same business are choices your team makes. AI can apply them. It shouldn't invent them.
