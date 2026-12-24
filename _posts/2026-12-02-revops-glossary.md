@@ -33,7 +33,7 @@ Alfie is a RevOps service for growing SaaS companies that run on HubSpot: hands-
 
 ## Rules and process
 
-**RevOps (revenue operations).**
+**{% include post-link.html slug="what-is-revops" text="RevOps (revenue operations)" %}.**
 The rules, systems and upkeep that keep a company's CRM, pipeline, ownership and reporting straight across sales, marketing and customer success.
 
 **Rules of engagement.**
