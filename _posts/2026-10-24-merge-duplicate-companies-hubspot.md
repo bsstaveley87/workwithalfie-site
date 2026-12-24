@@ -54,7 +54,7 @@ Decide this before you start, and write it as a rule. A sensible order (Example;
 2. **Same name and same country, with no domain on one record**: probably the same; review first.
 3. **Same name, different domains**: often not a duplicate. It may be a subsidiary or a regional office, which should be linked to a parent company, not merged.
 
-That third case matters. Merging a regional office into its parent loses the structure you need for ownership and reporting. Link it instead (HubSpot supports parent and child company associations).
+That third case matters. Merging a regional office into its parent loses the structure you need for ownership and reporting. Link it instead (HubSpot supports {% include post-link.html slug="hubspot-parent-child-companies" text="parent and child company associations" %}).
 
 ## Which values should win in a merge?
 

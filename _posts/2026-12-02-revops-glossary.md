@@ -118,7 +118,7 @@ Two or more CRM records that describe the same real-world company, {% include po
 Combining duplicate records into one, keeping the values your rules say should win.
 *At Alfie:* duplicates are merged once your admin approves, and merges always need a fresh admin approval. More in {% include post-link.html url="/blog/merge-duplicate-companies-hubspot/" text="how to merge duplicate companies in HubSpot" %}.
 
-**Parent and child company.**
+**{% include post-link.html slug="hubspot-parent-child-companies" text="Parent and child company" %}.**
 A link between a parent company record and its subsidiaries or regional offices, so related accounts roll up together.
 *At Alfie:* Alfie uses AI to suggest parent and subsidiary company links, and nothing changes in HubSpot until you approve it.
 

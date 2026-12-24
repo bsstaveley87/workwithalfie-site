@@ -84,7 +84,7 @@ How you keep one record per real-world thing.
 
 - When two records count as duplicates (same domain, same email)
 - Which values are kept in a merge
-- How subsidiaries and regional offices link to a parent company, and who owns each
+- How {% include post-link.html slug="hubspot-parent-child-companies" text="subsidiaries and regional offices link to a parent company" %}, and who owns each
 
 ### 5. Approvals and changes to the rules
 
