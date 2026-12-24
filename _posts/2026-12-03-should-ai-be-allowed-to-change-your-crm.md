@@ -102,7 +102,7 @@ If a rule changes, its sign-off should be given again.
 
 ## How does Alfie handle AI changes in HubSpot?
 
-Alfie is a RevOps service for growing SaaS companies that run on HubSpot: hands-on RevOps help plus automation that does the repetitive HubSpot upkeep, like merging duplicates, fixing required fields and routing new contacts and companies, by rules you set and with your admin in control of what changes.
+Alfie is a {% include post-link.html slug="what-is-revops" text="RevOps" %} service for growing SaaS companies that run on HubSpot: hands-on RevOps help plus automation that does the repetitive HubSpot upkeep, like merging duplicates, fixing required fields and routing new contacts and companies, by rules you set and with your admin in control of what changes.
 
 AI suggests. Your rules decide. Alfie is designed so that:
 

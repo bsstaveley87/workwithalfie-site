@@ -51,7 +51,7 @@ None of this is a HubSpot problem. It's what happens to any setup that doesn't g
 
 Alfie does the repetitive upkeep itself, working from rules that are written down before anything is automated.
 
-Alfie is a RevOps service for growing SaaS companies that run on HubSpot: hands-on RevOps help plus automation that does the repetitive HubSpot upkeep, like merging duplicates, fixing required fields and routing new contacts and companies, by rules you set and with your admin in control of what changes.
+Alfie is a {% include post-link.html slug="what-is-revops" text="RevOps" %} service for growing SaaS companies that run on HubSpot: hands-on RevOps help plus automation that does the repetitive HubSpot upkeep, like merging duplicates, fixing required fields and routing new contacts and companies, by rules you set and with your admin in control of what changes.
 
 Here's how that works:
 

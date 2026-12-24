@@ -83,7 +83,7 @@ We start on standard rules for the basics, adjusted to your team, and you get a 
 Be honest with yourself here. A hire is the better fit if:
 
 - **You need strategy more than upkeep.** If the open questions are "how should we segment the market" or "how should commission work", you need a person with judgment and a seat at the table.
-- **Your stack is wide.** If RevOps means stitching HubSpot to billing, product usage and a data warehouse, and making decisions across all of them, that's a job for someone in the business every day.
+- **Your stack is wide.** If {% include post-link.html slug="what-is-revops" text="RevOps" %} means stitching HubSpot to billing, product usage and a data warehouse, and making decisions across all of them, that's a job for someone in the business every day.
 - **You already have the rules and the volume.** If your rules are written, your team is large, and the upkeep alone fills a role, a dedicated person may be the right investment.
 - **You're on a CRM other than HubSpot.** Alfie works with HubSpot only.
 
