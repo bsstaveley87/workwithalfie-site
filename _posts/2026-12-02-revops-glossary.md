@@ -128,7 +128,7 @@ The ongoing work of keeping CRM records accurate, complete, consistent and free 
 **Standardized field.**
 A property written the same way on every record, such as one format for country names or phone numbers.
 
-**Property.**
+**{% include post-link.html slug="hubspot-properties-what-to-document" text="Property" %}.**
 HubSpot's name for a field on a record, such as close date, industry or lifecycle stage.
 
 **Property dictionary (data dictionary).**

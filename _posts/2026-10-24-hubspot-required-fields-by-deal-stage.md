@@ -64,7 +64,7 @@ HubSpot lets you mark properties as required when a deal moves into a given stag
 A simple order of work:
 
 1. **Write the rule first.** For each stage, list the required fields and one line on why. This becomes part of your rules of engagement (more in {% include post-link.html url="/blog/sales-rules-of-engagement-document/" text="what goes in a rules of engagement document" %}).
-2. **Check the properties exist and are the right type.** Turn free-text fields you'll report on into dropdowns before you require them.
+2. **Check the {% include post-link.html slug="hubspot-properties-what-to-document" text="properties" %} exist and are the right type.** Turn free-text fields you'll report on into dropdowns before you require them.
 3. **Set the requirements stage by stage** in your pipeline settings.
 4. **Tell the team** what changed and why, in one short message.
 

@@ -60,7 +60,7 @@ A few minutes on the spreadsheet saves a lot of merging later.
 1. **Remove duplicate rows** in the file itself, by email for contacts and by domain for companies.
 2. **Trim the domains.** Use acme.com, not https://www.acme.com/about. HubSpot only keeps the domain up to the top-level part.
 3. **Drop placeholder values** like "test" and "n/a", so they don't overwrite real data.
-4. **Match your property values.** If a dropdown in HubSpot says "United States", don't import "USA".
+4. **Match your {% include post-link.html slug="hubspot-properties-what-to-document" text="property values" %}.** If a dropdown in HubSpot says "United States", don't import "USA".
 5. **Leave blank cells blank** rather than filling them with guesses.
 
 ## Step 3: Import a small test batch

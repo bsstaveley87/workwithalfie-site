@@ -58,7 +58,7 @@ RevOps puts all three teams on one written set of {% include post-link.html slug
 
 In a growing SaaS company, RevOps usually lands on one of three people before there is a dedicated team:
 
-- **The founder** who set up HubSpot early on and still gets pulled into fixing duplicate records and cleaning up properties.
+- **The founder** who set up HubSpot early on and still gets pulled into fixing duplicate records and {% include post-link.html slug="hubspot-properties-what-to-document" text="cleaning up properties" %}.
 - **Someone who inherited it**, often in marketing or sales ops, where the rules live mostly in their head.
 - **An early RevOps hire** who was brought in for strategy and systems, but spends much of the week on routine record cleanup.
 

@@ -58,7 +58,7 @@ That third case matters. Merging a regional office into its parent loses the str
 
 ## Which values should win in a merge?
 
-Agree this before merging, not pair by pair. When records are merged, one record's value is kept for each property, and the others are lost or kept only in history. Check HubSpot's current documentation for exactly how your portal handles merged properties, because it varies by property.
+Agree this before merging, not pair by pair. When records are merged, one record's value is kept for {% include post-link.html slug="hubspot-properties-what-to-document" text="each property" %}, and the others are lost or kept only in history. Check HubSpot's current documentation for exactly how your portal handles merged properties, because it varies by property.
 
 Rules that work for most teams:
 
