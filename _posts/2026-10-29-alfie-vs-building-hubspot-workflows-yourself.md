@@ -69,7 +69,7 @@ Example: a Monday morning. Over the weekend, Alfie found three duplicate company
 
 | | Building workflows yourself | Alfie |
 |---|---|---|
-| Best for | Simple, stable, well-understood automations | The repetitive upkeep: merges, required fields, routing, tidying properties |
+| Best for | Simple, stable, well-understood automations | The repetitive upkeep: merges, required fields, routing, {% include post-link.html slug="hubspot-properties-what-to-document" text="tidying properties" %} |
 | Who designs the rules | Whoever builds the workflow | Standard rules for the basics, adjusted to your team with us |
 | Where the rules live | In the workflow settings, plus any notes you keep | Kept by Alfie, with a written copy you own |
 | Who sees a change first | Up to how you build it | Your rules say who needs to see it, and Alfie asks them in Slack |

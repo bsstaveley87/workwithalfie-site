@@ -82,7 +82,7 @@ Linking two companies changes how accounts roll up in reports and can change how
 
 ## Where Alfie fits
 
-Alfie uses AI to suggest which companies belong together, like Acme EU under Acme, using your domain and hierarchy rules and the fields already in HubSpot, and nothing changes in HubSpot until you approve it. Fixed rule checks decide what is allowed, and nothing changes on an AI suggestion alone. In the first week Alfie only reads HubSpot: it shows what it would fix and changes nothing. Approvals start in week two. See [what Alfie does](/features/) and {% include post-link.html slug="should-ai-be-allowed-to-change-your-crm" text="should AI be allowed to change your CRM?" %}.
+Alfie uses AI to suggest which companies belong together, like Acme EU under Acme, using your domain and hierarchy rules and the {% include post-link.html slug="hubspot-properties-what-to-document" text="fields" %} already in HubSpot, and nothing changes in HubSpot until you approve it. Fixed rule checks decide what is allowed, and nothing changes on an AI suggestion alone. In the first week Alfie only reads HubSpot: it shows what it would fix and changes nothing. Approvals start in week two. See [what Alfie does](/features/) and {% include post-link.html slug="should-ai-be-allowed-to-change-your-crm" text="should AI be allowed to change your CRM?" %}.
 
 ## A short parent-child checklist
 

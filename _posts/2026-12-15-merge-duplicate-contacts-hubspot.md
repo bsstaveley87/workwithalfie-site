@@ -57,7 +57,7 @@ Don't merge on a typo until a person has looked at both records. Company duplica
 
 ## Which values should win
 
-Agree this once, not pair by pair. You choose a primary contact, the record that remains. By default HubSpot keeps that record's property values, and uses the other record's value where the primary one is empty. You can pick the value to keep for the properties you review.
+Agree this once, not pair by pair. You choose a primary contact, the record that remains. By default HubSpot keeps that record's {% include post-link.html slug="hubspot-properties-what-to-document" text="property values" %}, and uses the other record's value where the primary one is empty. You can pick the value to keep for the properties you review.
 
 These contact properties don't follow that default:
 
