@@ -48,7 +48,7 @@ What to check: who keeps the setup running once the project ends, and whether th
 
 ## When is a freelance admin the right call?
 
-A good freelance HubSpot admin is flexible, hands-on and often deeply experienced. Consider one when:
+A good {% include post-link.html slug="hubspot-admin-jobs-founders-week" text="freelance HubSpot admin" %} is flexible, hands-on and often deeply experienced. Consider one when:
 
 - **The work changes week to week.** A report one week, a property cleanup the next, a new form after that.
 - **You want one named person.** Someone who learns your portal and your team.
