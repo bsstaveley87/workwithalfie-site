@@ -31,7 +31,7 @@ related_pages: [/features, /security]
 related_posts: [/blog/merge-duplicate-companies-hubspot/, /blog/import-contacts-hubspot-without-duplicates/, /blog/who-should-approve-crm-changes/]
 ---
 
-Merging contacts in HubSpot puts one person back on one record. HubSpot already deduplicates contacts by email, so that check is doing its job. The duplicates left are the ones it never sees: the same person with two emails, a work address and a personal one, a typo, or a contact an import or another tool created with no email. Those need a written rule for what counts as a duplicate and which values win, and your admin approves each batch.
+Merging contacts in HubSpot puts one person back on one record. HubSpot already deduplicates contacts by email, so that check is doing its job. The duplicates left are the ones it never sees: the same person with two emails, a work address and a personal one, a typo, or a contact an import or another tool created with no email. Those need a written rule for what counts as a duplicate and which values win, and your {% include post-link.html slug="hubspot-admin-jobs-founders-week" text="admin approves each batch" %}.
 
 ## The duplicates email matching leaves behind
 

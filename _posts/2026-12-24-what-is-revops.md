@@ -73,7 +73,7 @@ You do not need a big headcount to feel the gap. Most small teams realize they n
 - Reps debate who owns an inbound lead because the tie-break rule was never written down.
 - A rep leaves and nobody has a written rule for how their accounts, contacts and open deals get moved.
 
-Recognizing that gap does not automatically mean hiring a full-time RevOps person. If most of the backlog is repetitive HubSpot upkeep rather than cross-system strategy, ongoing help may fit better first. See {% include post-link.html slug="alfie-vs-hiring-a-revops-person" text="Alfie vs hiring a RevOps person" %} and {% include post-link.html slug="hubspot-agency-freelance-admin-or-ongoing-revops-help" text="how to choose between a HubSpot agency, a freelance admin and ongoing RevOps help" %}.
+Recognizing that gap does not automatically mean hiring a full-time RevOps person. If most of the backlog is {% include post-link.html slug="hubspot-admin-jobs-founders-week" text="repetitive HubSpot upkeep" %} rather than cross-system strategy, ongoing help may fit better first. See {% include post-link.html slug="alfie-vs-hiring-a-revops-person" text="Alfie vs hiring a RevOps person" %} and {% include post-link.html slug="hubspot-agency-freelance-admin-or-ongoing-revops-help" text="how to choose between a HubSpot agency, a freelance admin and ongoing RevOps help" %}.
 
 ## Where to start without overcomplicating it
 

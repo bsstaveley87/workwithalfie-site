@@ -29,7 +29,7 @@ related_pages: [/features]
 related_posts: [/blog/sales-rules-of-engagement-document/, /blog/who-should-approve-crm-changes/, /blog/import-contacts-hubspot-without-duplicates/]
 ---
 
-When a rep leaves, their accounts don't leave with them. The contacts, companies, deals, tickets and tasks they owned stay in HubSpot with their name on them until someone moves them. Reassign them object by object, by the ownership rules you already have, and have your admin approve each batch before anything moves.
+When a rep leaves, their accounts don't leave with them. The contacts, companies, deals, tickets and tasks they owned stay in HubSpot with their name on them until someone moves them. Reassign them object by object, by the ownership rules you already have, and have your {% include post-link.html slug="hubspot-admin-jobs-founders-week" text="admin approve each batch" %} before anything moves.
 
 ## What happens when you deactivate the user
 

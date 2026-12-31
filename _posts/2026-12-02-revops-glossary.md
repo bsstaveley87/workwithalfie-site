@@ -53,7 +53,7 @@ A named person's explicit yes before a change is made.
 *At Alfie:* your rules say which changes need a person and which person, and Alfie asks them in Slack and waits. More in {% include post-link.html url="/blog/who-should-approve-crm-changes/" text="who should approve CRM changes" %}.
 
 **Admin sign-off.**
-A recorded decision by your HubSpot admin that a rule can run without asking each time.
+A recorded decision by your {% include post-link.html slug="hubspot-admin-jobs-founders-week" text="HubSpot admin" %} that a rule can run without asking each time.
 
 **Approval-first (at Alfie).**
 The mode where Alfie proposes each fix and every write waits for a person to approve it in Slack; every team starts here, after a first read-only week.

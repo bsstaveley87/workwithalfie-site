@@ -44,7 +44,7 @@ The first two need judgment, context and time in meetings. The third never stops
 
 ## What does Alfie cover?
 
-Alfie does the third kind of work, the repetitive HubSpot upkeep, so nobody on your team has to.
+Alfie does the third kind of work, the {% include post-link.html slug="hubspot-admin-jobs-founders-week" text="repetitive HubSpot upkeep" %}, so nobody on your team has to.
 
 Alfie is a RevOps service for growing SaaS companies that run on HubSpot: hands-on RevOps help plus automation that does the repetitive HubSpot upkeep, like merging duplicates, fixing {% include post-link.html slug="hubspot-required-fields-by-deal-stage" text="required fields" %} and routing new contacts and companies, by rules you set and with your admin in control of what changes.
 
@@ -93,7 +93,7 @@ If you already have a RevOps team with your rules written down and running, you 
 
 It tends to fit when:
 
-- **HubSpot is still on the founder's desk.** You've run it since the first deal, and you're still the one merging records at 11 PM.
+- **HubSpot is still on the {% include post-link.html slug="hubspot-admin-jobs-founders-week" text="founder's desk" %}.** You've run it since the first deal, and you're still the one merging records at 11 PM.
 - **Someone inherited it.** A sales, marketing or ops lead picked HubSpot up along the way and is fixing records on top of the day job, with a cleanup list that never gets shorter.
 - **You're not sure what the role should be yet.** Handing off the upkeep first shows you what's left. That makes the eventual job description sharper.
 - **The rules live in someone's head.** "Enterprise deals go to Dana" works until someone new has to apply it. Writing the rules down is useful whether or not you hire later.
